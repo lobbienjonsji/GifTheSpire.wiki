@@ -8,7 +8,7 @@ Create A Sprite Sheet of your Animation in Form of a png-File.
 You can use: https://ezgif.com/gif-to-sprite to easily convert GIFs into Sprite Sheets.
 
 Step 3:
-Add a Public Static GifAnimation /*Your Name Goes Here*/ = new GifAnimation(String Path to Sprite Sheet, int Columns of your Spritesheet, int Rows of your Spritesheet, float x coordinate, float y coordinate, float Size Multiplier X, float Size Multiplier Y) to your main Mod File.
+Add a ```public static GifAnimation /*Your Name Goes Here*/ = new GifAnimation(String Path to Sprite Sheet, int Columns of your Spritesheet, int Rows of your Spritesheet, float x coordinate, float y coordinate, float Size Multiplier X, float Size Multiplier Y)``` to your main Mod File.
 
 Step 4:
 Implement The PostInitializeSubscriber into your Main Mod file.
