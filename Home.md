@@ -1,7 +1,7 @@
 # Adding your Custom Animation
 
 Step 1:
-Add GifTheSpireLib to your Dependencies.
+Add GifTheSpireLib to your Dependencies.Make sure to import the Class GifAnimation.
 
 Step 2:
 Create A Sprite Sheet of your Animation in Form of a png-File.
