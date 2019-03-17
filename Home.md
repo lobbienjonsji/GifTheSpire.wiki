@@ -1,4 +1,4 @@
-#Adding Custom Animation
+# Adding your Custom Animation
 
 Step 1:
 Add GifTheSpireLib to your Dependencies.
@@ -29,5 +29,6 @@ After calling the .create() Method you can choose where you want to add the Anim
 
 - Call .addAsCharacterAnimation(YourCharacterHere.class.getName()) to replace the Character Sprite with the Animation it will automatically align itself and scale by the given Multipliers. 
 
-Hiding and Showing the Animation
+# Hiding and Showing the Animation
+
 Using the public Boolean .ishidden on the Animation will hide and show the Animation. Use it to, for example, Show a custom Background whenever you play a certain Card or change the Card Art depending on the Mode your custom Character is in etc. etc.
