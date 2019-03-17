@@ -14,21 +14,21 @@ Step 4:
 Implement The PostInitializeSubscriber into your Main Mod file.
 
 Step 5:
-Call the .create() Method on your Animation in the receivePostInitialize() Method.
+Call the ```.create()``` Method on your Animation in the ```receivePostInitialize()``` Method.
 
 Step 6:
-After calling the .create() Method you can choose where you want to add the Animation:
+After calling the ```.create()``` Method you can choose where you want to add the Animation:
 
-- Call .addAsBackgroundAnimation() to add the Animation as custom Background. It will automatically scale and align itself.
+- Call ```.addAsBackgroundAnimation()``` to add the Animation as custom Background. It will automatically scale and align itself.
 
-- Call .addAsCardAnimation("CardIDHere") to add the Animation to a Card. It will automatically scale and align itself.
+- Call ```.addAsCardAnimation("CardIDHere")``` to add the Animation to a Card. It will automatically scale and align itself.
 
-- Call .addAsEventAnimation(YourEventHere.class.getName()) to add the Animation to an Event. It will automatically align itself and scale by the given Multipliers.(If you want it to fill the entire Picture box of the Event, make sure that the Animations Size and the Size Multipliers scale it into a 600 by 600 Square e.g. if the Size of a Frame of the Animation is 200x300 Pixels set the Size Multiplier X to 3.0F and the Size Multiplier Y to 2.0F).
+- Call ```.addAsEventAnimation(YourEventHere.class.getName())``` to add the Animation to an Event. It will automatically align itself and scale by the given Multipliers. (If you want it to fill the entire Picture box of the Event, make sure that the Animations Size and the Size Multipliers scale it into a 600 by 600 Square e.g. if the Size of a Frame of the Animation is 200x300 Pixels set the Size Multiplier X to 3.0F and the Size Multiplier Y to 2.0F).
 
-- Call .addAsForeGroundAnimation() to add the Animation in Front of everything. It will appear at the given Coordinates and scale by the given Multipliers.
+- Call ```.addAsForeGroundAnimation()``` to add the Animation in Front of everything. It will appear at the given Coordinates and scale by the given Multipliers.
 
-- Call .addAsCharacterAnimation(YourCharacterHere.class.getName()) to replace the Character Sprite with the Animation it will automatically align itself and scale by the given Multipliers. 
+- Call ```.addAsCharacterAnimation(YourCharacterHere.class.getName())``` to replace the Character Sprite with the Animation it will automatically align itself and scale by the given Multipliers. 
 
 # Hiding and Showing the Animation
 
-Using the public Boolean .ishidden on the Animation will hide and show the Animation. Use it to, for example, Show a custom Background whenever you play a certain Card or change the Card Art depending on the Mode your custom Character is in etc. etc.
+Using the public Boolean ```.ishidden``` on the Animation will hide and show the Animation. Use it to, for example, to show a custom Background whenever you play a certain Card or change the Card Art depending on the Mode your custom Character is in etc. etc.
