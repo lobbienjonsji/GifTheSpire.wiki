@@ -27,7 +27,7 @@ After calling the ```.create()``` Method you can choose where you want to add th
 
 - Call ```.addAsForeGroundAnimation()``` to add the Animation in Front of everything. It will appear at the given Coordinates and scale by the given Multipliers.
 
-- Call ```.addAsCharacterAnimation(YourCharacterHere.class.getName())``` to replace the Character Sprite with the Animation it will automatically align itself and scale by the given Multipliers. IMPORTANT: If you are using this to overwrite a modded Character, it will only work if the Character uses a Spine Animation!
+- Call ```.addAsCharacterAnimation(YourCharacterHere.class.getName())``` to replace the Character Animation with the Animation it will automatically align itself and scale by the given Multipliers. IMPORTANT: If you are using this to overwrite a modded Character, it will only work if the Character uses a Spine Animation!
 
 # Hiding and Showing the Animation
 
