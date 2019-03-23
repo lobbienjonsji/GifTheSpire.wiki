@@ -32,3 +32,7 @@ After calling the ```.create()``` Method you can choose where you want to add th
 # Hiding and Showing the Animation
 
 Using the public Boolean ```.ishidden``` on the Animation will hide and show the Animation. Use it to, for example, to show a custom Background whenever you play a certain Card or change the Card Art depending on the Mode your custom Character is in etc. etc.
+
+# Changing the Frameduration
+
+Using the Method ```setAnimationspeed(float SecondsPerFrame)``` You can change the frame duration of your animation.
