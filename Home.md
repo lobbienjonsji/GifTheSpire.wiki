@@ -1,35 +1,40 @@
 # Adding your Custom Animation
 
-Step 1:
+**Step 1:**
 Add GifTheSpireLib to your dependencies in your droject and your Pom file, as well as ModTheSpire.json(modID, groupID and artifact ID are all GifTheSpireLib). Make sure to import the class GifAnimation.
 
-Step 2:
+**Step 2:**
 Create a sprite sheet of your animation in form of a png-File.
 You can use: https://ezgif.com/gif-to-sprite to easily convert GIFs into Sprite Sheets.
 
-Step 3:
+**Step 3:**
 Add a ```public static GifAnimation /*Your Name Goes Here*/ = new GifAnimation(String path to sprite sheet, int columns of your spritesheet, int rows of your spritesheet, float x coordinate, float y coordinate, float size multiplier X, float size multiplier Y, (optional) number of empty frames)``` to your main mod file.
 
-Step 4:
+**Step 4:**
 Implement The PostInitializeSubscriber into your main mod file.
 
-Step 5:
+**Step 5:**
 Call the ```.create()``` method on your animation in the ```receivePostInitialize()``` Method.
 
-Step 6:
+**Step 6:**
 After calling the ```.create()``` method you can choose where you want to add the animation:
 
-- Call ```.addAsBackgroundAnimation()``` to add the animation as custom background. It will automatically scale and align itself.
+  - Call ```.addAsBackgroundAnimation()``` to add the animation as custom background. It will automatically scale and align itself.
 
-- Call ```.addAsCardAnimation("CardIDHere")``` to add the animation to a card. It will automatically scale and align itself.
+  - Call ```.addAsCardAnimation("CardIDHere")``` to add the animation to a card. It will automatically scale and align itself.
 
-- Call ```.addAsEventAnimation(YourEventHere.class.getName())``` to add the animation to an event. It will automatically align itself to the center of the event image and scale by the given multipliers. (The picture box of an event is 600 * 600 pixels).
+  - Call ```.addAsEventAnimation(YourEventHere.class.getName())``` to add the animation to an event. It will automatically align itself to the center of 
+    the event image and scale by the given multipliers. (The picture box of an event is 600 * 600 pixels).
 
-- Call ```.addAsForeGroundAnimation()``` to add the animation in front of everything. It will appear at the given coordinates and scale by the given multipliers.
+  - Call ```.addAsForeGroundAnimation()``` to add the animation in front of everything. It will appear at the given coordinates and scale by the given 
+    multipliers.
 
-- Call ```.addAsCharacterAnimation(YourCharacterHere.class.getName())``` to replace the character animation with the given animation. It will automatically align itself and scale by the given Multipliers. IMPORTANT: If you are using this to overwrite a modded character, it will only work if the character uses a spine animation!
+  - Call ```.addAsCharacterAnimation(YourCharacterHere.class.getName())``` to replace the character animation with the given animation. It will 
+    automatically align itself and scale by the given Multipliers. IMPORTANT: If you are using this to overwrite a modded character, it will only work if 
+    the character uses a spine animation!
 
-- Call ```.addAsMonsterAnimation("MonsterID")``` to replace or add the animation to a monster it will automatically align itself and scale by the given multipliers. 
+  - Call ```.addAsMonsterAnimation("MonsterID")``` to replace or add the animation to a monster it will automatically align itself and scale by the given 
+    multipliers. 
 
 # Hiding and Showing the Animation
 
