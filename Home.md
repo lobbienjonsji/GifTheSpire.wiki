@@ -50,3 +50,9 @@ After calling the ```.create()``` method you can choose where you want to add th
 
 - Using the method ```playOnce()``` on an animation, will play the animation once, except for cards.
   ->  Use the method ```playOnceForSpecificCard(abstractCard c)``` for card animations instead.
+
+# PostAnimationEnd Subscriber
+
+- This mod adds adds a new subscriber. If you want to use it add ```GifTheSpireLib.subscribe(this)``` in your initialize method first.
+
+- Implement the interface PostAnimationEnd. After the last frame of an animation is played, it will recieve the animation. 
